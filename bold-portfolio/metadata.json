@@ -1,0 +1,6 @@
+{
+  "name": "Bold Portfolio",
+  "description": "A multidisciplinary designer portfolio with bold typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
